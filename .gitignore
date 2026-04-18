@@ -1,0 +1,29 @@
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Keystore - JANGAN pernah commit!
+*.keystore
+*.jks
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle
+gradle-wrapper.jar
+.gradletasknamecache

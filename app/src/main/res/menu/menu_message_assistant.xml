@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_copy"
+        android:title="Salin Pesan"
+        android:icon="@drawable/ic_copy" />
+    <item
+        android:id="@+id/action_copy_code"
+        android:title="Salin Kode"
+        android:icon="@drawable/ic_copy" />
+    <item
+        android:id="@+id/action_speak"
+        android:title="Bacakan"
+        android:icon="@drawable/ic_volume_up" />
+    <item
+        android:id="@+id/action_delete"
+        android:title="Hapus"
+        android:icon="@drawable/ic_delete" />
+</menu>

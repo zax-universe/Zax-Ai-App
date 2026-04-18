@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A0A">
+
+    <TextView
+        android:id="@+id/tvLockTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Masukkan PIN"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="80dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvPinDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="○ ○ ○ ○"
+        android:textColor="#4A90D9"
+        android:textSize="24sp"
+        android:letterSpacing="0.3"
+        android:layout_marginTop="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvLockTitle" />
+
+    <TextView
+        android:id="@+id/tvPinError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FF6B6B"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPinDots" />
+
+    <!-- Numpad -->
+    <GridLayout
+        android:id="@+id/numpad"
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="4"
+        android:layout_marginTop="40dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvPinError">
+
+        <Button android:id="@+id/btn1" style="@style/PinButton" android:text="1" />
+        <Button android:id="@+id/btn2" style="@style/PinButton" android:text="2" />
+        <Button android:id="@+id/btn3" style="@style/PinButton" android:text="3" />
+        <Button android:id="@+id/btn4" style="@style/PinButton" android:text="4" />
+        <Button android:id="@+id/btn5" style="@style/PinButton" android:text="5" />
+        <Button android:id="@+id/btn6" style="@style/PinButton" android:text="6" />
+        <Button android:id="@+id/btn7" style="@style/PinButton" android:text="7" />
+        <Button android:id="@+id/btn8" style="@style/PinButton" android:text="8" />
+        <Button android:id="@+id/btn9" style="@style/PinButton" android:text="9" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Button android:id="@+id/btn0" style="@style/PinButton" android:text="0" />
+        <ImageButton
+            android:id="@+id/btnBackspace"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/bg_pin_button"
+            android:src="@drawable/ic_backspace"
+            android:tint="#888888"
+            android:contentDescription="Hapus" />
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

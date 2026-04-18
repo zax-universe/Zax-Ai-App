@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zax Ai</string>
+    <string name="hint_message">Ketik pesan...</string>
+    <string name="hint_api_key">Masukkan API Key</string>
+    <string name="btn_send">Kirim</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="copied">Tersalin!</string>
+    <string name="session_reset">Sesi chat direset</string>
+    <string name="error_api_key_invalid">API Key tidak valid. Periksa di Pengaturan.</string>
+    <string name="error_no_internet">Tidak ada koneksi internet</string>
+    <string name="error_quota_exceeded">Kuota API habis!</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="history_title">Riwayat Chat</string>
+    <string name="new_chat">Chat Baru</string>
+    <string name="listening">Mendengarkan...</string>
+    <string name="voice_input_unavailable">Voice input tidak tersedia di perangkat ini</string>
+    <string name="tts_enabled">TTS Diaktifkan</string>
+    <string name="tts_disabled">TTS Dinonaktifkan</string>
+</resources>

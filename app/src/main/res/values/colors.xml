@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama (Hitam Putih) -->
+    <color name="colorBackground">#0A0A0A</color>
+    <color name="colorSurface">#111111</color>
+    <color name="colorSurface2">#1A1A1C</color>
+    <color name="colorSurface3">#2C2C2E</color>
+
+    <!-- Aksen Biru Navy -->
+    <color name="colorAccent">#4A90D9</color>
+    <color name="colorAccentDark">#2A70B9</color>
+    <color name="colorAccentLight">#6AAAE9</color>
+
+    <!-- Teks -->
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#AAAAAA</color>
+    <color name="colorTextTertiary">#555555</color>
+    <color name="colorTextDisabled">#333333</color>
+
+    <!-- Status -->
+    <color name="colorError">#FF6B6B</color>
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorWarning">#FFA726</color>
+
+    <!-- Border -->
+    <color name="colorBorder">#2A2A2C</color>
+    <color name="colorBorderLight">#1A1A1A</color>
+
+    <!-- User bubble -->
+    <color name="colorUserBubble">#2C2C2E</color>
+    <!-- AI bubble -->
+    <color name="colorAiBubble">#1A1A1C</color>
+</resources>

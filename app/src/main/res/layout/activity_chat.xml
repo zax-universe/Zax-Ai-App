@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A0A">
+
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:background="#111111"
+        android:elevation="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton android:id="@+id/btnHistory" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_history"
+            android:tint="#CCCCCC" android:contentDescription="Riwayat" />
+
+        <TextView android:id="@+id/tvIncognitoIndicator" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginStart="4dp"
+            android:background="@drawable/bg_pin_badge" android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp" android:text="INCOGNITO" android:textColor="#AAAAAA"
+            android:textSize="9sp" android:visibility="gone" />
+
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:gravity="center" android:text="Dabi AI"
+            android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+
+        <ImageButton android:id="@+id/btnResetSession" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_reset"
+            android:tint="#CCCCCC" android:contentDescription="Reset" />
+
+        <ImageButton android:id="@+id/btnNewChat" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_add"
+            android:tint="#CCCCCC" android:contentDescription="Baru" />
+
+        <ImageButton android:id="@+id/btnSettings" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_settings"
+            android:tint="#CCCCCC" android:contentDescription="Setting" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvError" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:background="#CC220000" android:paddingHorizontal="16dp" android:paddingVertical="8dp"
+        android:textColor="#FF6B6B" android:textSize="13sp" android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvMessages"
+        android:layout_width="0dp" android:layout_height="0dp"
+        android:clipToPadding="false" android:paddingVertical="8dp" android:scrollbars="none"
+        app:layout_constraintBottom_toTopOf="@id/bottomContainer"
+        app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <ProgressBar android:id="@+id/progressLoading" android:layout_width="28dp" android:layout_height="28dp"
+        android:visibility="gone" android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@id/bottomContainer"
+        app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView android:id="@+id/tvVoiceStatus" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:background="@drawable/bg_voice_status"
+        android:paddingHorizontal="16dp" android:paddingVertical="8dp"
+        android:text="Mendengarkan..." android:textColor="#FFFFFF" android:textSize="13sp"
+        android:visibility="gone" android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@id/bottomContainer"
+        app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout android:id="@+id/bottomContainer" android:layout_width="0dp"
+        android:layout_height="wrap_content" android:background="#111111"
+        android:elevation="8dp" android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout android:id="@+id/commandPaletteContainer" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:background="#0F0F0F"
+            android:orientation="vertical" android:visibility="gone">
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp" android:paddingTop="8dp" android:paddingBottom="4dp"
+                android:text="PERINTAH" android:textColor="#4A90D9" android:textSize="10sp" />
+
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvCommandPalette"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal"
+            android:paddingHorizontal="8dp" android:paddingVertical="8dp">
+
+            <ImageButton android:id="@+id/btnMic" android:layout_width="44dp" android:layout_height="44dp"
+                android:background="@drawable/bg_icon_button" android:src="@drawable/ic_mic"
+                android:tint="#888888" android:contentDescription="Mic" />
+
+            <EditText android:id="@+id/etMessage" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_marginHorizontal="8dp" android:layout_weight="1"
+                android:background="@drawable/bg_input_field"
+                android:hint="Ketik pesan atau /perintah..." android:hintTextColor="#444444"
+                android:inputType="textMultiLine|textCapSentences" android:maxLines="5"
+                android:paddingHorizontal="14dp" android:paddingVertical="10dp"
+                android:textColor="#FFFFFF" android:textSize="15sp" />
+
+            <ImageButton android:id="@+id/btnStop" android:layout_width="44dp" android:layout_height="44dp"
+                android:background="@drawable/bg_send_button" android:src="@drawable/ic_stop"
+                android:tint="#FFFFFF" android:visibility="gone" android:contentDescription="Stop" />
+
+            <ImageButton android:id="@+id/btnSend" android:layout_width="44dp" android:layout_height="44dp"
+                android:background="@drawable/bg_send_button" android:src="@drawable/ic_send"
+                android:tint="#FFFFFF" android:contentDescription="Kirim" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
